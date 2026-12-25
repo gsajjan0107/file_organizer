@@ -42,7 +42,7 @@ File-Organizer/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/gsajjan0107/file_organizer.git
    ```
 
 2. Navigate to the project directory:
